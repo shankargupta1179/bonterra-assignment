@@ -36,7 +36,6 @@ Claude Code (Claude Sonnet 5.6) analysed the brief, drafted the spec and plan, a
 - Refused actions are only logged to stderr; there is no audit table. A caller-supplied request ID is logged as sent.
 - Reset deletes the database, so servers must be stopped first.
 - SQLite serialises all writers and needs a local disk.
-- Written documentation is longer than the requested three pages.
 
 ## Next priorities
 
