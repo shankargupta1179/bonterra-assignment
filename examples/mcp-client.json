@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "bridge-case-worker": {
+      "command": "/ABSOLUTE/PATH/TO/bonterra-assignment/.venv/bin/python",
+      "args": ["-m", "bridge.server"],
+      "env": {
+        "BRIDGE_DB": "/ABSOLUTE/PATH/TO/bonterra-assignment/data/bridge.db",
+        "BRIDGE_IDENTITY": "cb_case"
+      }
+    }
+  }
+}
